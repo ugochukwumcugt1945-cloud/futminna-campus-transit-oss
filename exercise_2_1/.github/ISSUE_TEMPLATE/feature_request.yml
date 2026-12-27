@@ -1,0 +1,52 @@
+name: Feature Request
+description: Suggest a new feture for the campus shuttle system 
+title: "[Feature]"
+labels: ["enhancement"]
+body:
+ - type: markdown
+   attributes:
+   value: "Thanks you for suggesting an improvement.Please explain your idea."
+
+ - type: textarea
+   id:problem:
+   attributes:
+    label: is your feature request related to a problem?
+    description: Explain the problem you want to solve.
+    placeholder: Describe the problem.
+   validations:
+    required: true
+
+   -type: textarea
+   id: solution
+   attributes:
+   label: Describe your proposed solution
+   description: Explain the feature you would like added.
+   placeholder: Describe your idea.
+validations:
+  required: true
+
+  -type: textarea
+  id: solution
+  attributes:
+  label: Describe your proposed solution
+  description: Explain the featureyou would like added.
+  placeholder: Describe your idea.
+validations:
+  required: true
+
+  -type: textarea
+  id: alternatives
+  attributes:
+  label: alternatives considered
+  description: Have you considered other solution?
+validations:
+ required: false
+
+
+ -type: textarea
+ id: additional 
+ attributes:
+  label: additional context
+  description: add examples or other useful information.
+validations:
+ required: false 
